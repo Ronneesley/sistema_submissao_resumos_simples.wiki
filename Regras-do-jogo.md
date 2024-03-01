@@ -1,5 +1,3 @@
-# Regras do Jogo
-
 **40 atividades**
 
 * 05: análise
