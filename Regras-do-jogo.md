@@ -25,5 +25,15 @@ Veja detalhes deste recurso em [GitHub Pages](https://pages.github.com/)
 
 Não esqueça de validar seu Currículo em [Validador W3C](https://validator.w3.org/)
 
+Penalização por erro:
+
+- < 5 erros: 0,0
+
+- < 10 erros: 0,1
+
+- < 15 erros: 0,2
+
+- maior ou igual a 15 erros: 0,3
+
 **Seja criativo no design :)**
 
