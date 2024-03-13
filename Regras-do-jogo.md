@@ -1,4 +1,6 @@
-**40 atividades**
+# 40 atividades no Git Hub Nota: 9,5
+
+Sendo:
 
 * 05: análise
 
@@ -8,8 +10,13 @@
 
 * 20: desenvolvimento
 
+# Currículo (entrega dia 14/03) Nota: 0,5
 
+Incluir: nome, e-mail, cidade (mora e trabalha), descrição
+das principais habilidades (linguagens, softwares, etc.), cursos, locais 
+de trabalho, resumos ou artigos publicados, softwares feitos, foto.
 
-9,5 atividades
+Formulário de contato (sem funcionar), contendo: nome, assunto, descrição
 
-0,5 currículo (dia 14/03)
+Seja criativo no design :)
+
