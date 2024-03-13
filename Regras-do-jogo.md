@@ -16,7 +16,12 @@ Incluir: nome, e-mail, cidade (mora e trabalha), descrição
 das principais habilidades (linguagens, softwares, etc.), cursos, locais 
 de trabalho, resumos ou artigos publicados, softwares feitos, foto.
 
-Formulário de contato (sem funcionar), contendo: nome, assunto, descrição
+Formulário de contato (sem funcionar), contendo: nome, assunto, descrição.
 
-Seja criativo no design :)
+Para publicar no GitHub *pages*, crie um repositório com o nome do seu usuário seguindo
+o sufixo: **usuario.github.io.**
+
+Veja detalhes deste recurso em [GitHub Pages](https://pages.github.com/)
+
+**Seja criativo no design :)**
 
