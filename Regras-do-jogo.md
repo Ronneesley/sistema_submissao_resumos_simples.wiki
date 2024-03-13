@@ -23,5 +23,7 @@ o sufixo: **usuario.github.io.**
 
 Veja detalhes deste recurso em [GitHub Pages](https://pages.github.com/)
 
+Não esqueça de validar seu Currículo em [Validador W3C](https://validator.w3.org/)
+
 **Seja criativo no design :)**
 
