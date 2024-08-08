@@ -10,6 +10,14 @@ Sendo:
 
 * 20: desenvolvimento
 
+# Parcial - 20 atividades das 40 atividades (29/08) - 4,75 pontos
+
+* 03: análise
+* 07: projeto
+* 10: desenvolvimento
+
+# Restante: 4,75 pontos
+
 # Currículo (entrega dia 14/03) Nota: 0,5
 
 Incluir: nome, e-mail, cidade (mora e trabalha), descrição
