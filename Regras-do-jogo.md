@@ -12,6 +12,8 @@ Sendo:
 
 # Parcial - 20 atividades das 40 atividades (29/08) - 4,75 pontos
 
+_Prorrogado para dia 04/09_
+
 * 03: análise
 * 07: projeto
 * 10: desenvolvimento
