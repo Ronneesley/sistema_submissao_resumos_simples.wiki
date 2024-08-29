@@ -16,6 +16,13 @@ Sendo:
 * 07: projeto
 * 10: desenvolvimento
 
+# Parcial 2 (12/09) - 4,75 pontos
+
+* 02: análise
+* 03: projeto
+* 05: testes
+* 10: desenvolvimento
+
 # Restante: 4,75 pontos
 
 # Currículo (entrega dia 14/03) Nota: 0,5
